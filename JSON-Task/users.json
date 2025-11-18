@@ -1,0 +1,18 @@
+[
+  {
+    "Id": 0,
+    "Name": "fatima",
+    "Username": "fatima",
+    "Email": "fatima@gmail.com",
+    "PhoneNumber": "050-648-45-62",
+    "IsUserDeleted": false
+  },
+  {
+    "Id": 1,
+    "Name": "samaya",
+    "Username": "samaya",
+    "Email": "samaya@gmail.com",
+    "PhoneNumber": "050-999-99-99",
+    "IsUserDeleted": true
+  }
+]

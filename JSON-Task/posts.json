@@ -1,0 +1,16 @@
+[
+  {
+    "UserId": 0,
+    "Id": 0,
+    "Title": "f",
+    "Body": "f",
+    "IsPostDeleted": false
+  },
+  {
+    "UserId": 0,
+    "Id": 1,
+    "Title": "t",
+    "Body": "t",
+    "IsPostDeleted": true
+  }
+]
